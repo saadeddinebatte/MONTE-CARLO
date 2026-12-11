@@ -1,0 +1,7 @@
+# Fichiers Python compilés
+*.pyc
+__pycache__/
+
+# Fichiers de modèles sauvegardés
+*.pkl
+
